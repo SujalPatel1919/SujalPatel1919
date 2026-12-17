@@ -3,7 +3,8 @@
 Built from the Notion template you linked, recoloured to **cream & gold**:
 animated SVG cards (header pixel portrait + name, about git-log, stack tiles,
 stat towers, languages grid, streak graph, link buttons, footer) in light and
-dark versions. No projects listed yet — add them later via `profile/config.json`.
+dark versions. The Portfolio Website project is listed via `profile/config.json` —
+add more projects there (up to 4) as they ship.
 
 ## What's here
 

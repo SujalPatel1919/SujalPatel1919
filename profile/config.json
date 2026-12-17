@@ -5,7 +5,7 @@
   "role": "AI/ML · DATA ANALYTICS · FULL-STACK · MOBILE",
   "location": "INDIA — OPEN TO REMOTE / HYBRID",
   "about": [
-    { "when": "today", "date": "now", "message": "Building intelligent, data-driven products end to end" },
+    { "when": "today", "date": "now", "message": "B.Tech CSE '28 — building skills through real projects" },
     { "when": "this week", "date": "this week", "message": "Sharpening AI/ML and data analytics skills" },
     { "when": "last month", "date": "last month", "message": "Building responsive web apps with React and Next.js" },
     { "when": "2025", "date": "2025", "message": "Started on GitHub — first steps in code" }
@@ -16,7 +16,15 @@
     "Jupyter Notebook", "TensorFlow", "scikit-learn", "Amazon Web Services (AWS)",
     "Git", "GitHub", "Problem Solving"
   ],
-  "projects": [],
+  "projects": [
+    {
+      "name": "Portfolio Website",
+      "description": "3D animated portfolio — Next.js, real-time WebGL hero, printable resume, live site on Vercel",
+      "language": "TypeScript",
+      "tags": ["Next.js", "Three.js", "Tailwind CSS"],
+      "url": "https://portfolio-gamma-rosy-67.vercel.app"
+    }
+  ],
   "links": [
     { "label": "GitHub", "sub": "@SujalPatel1919", "url": "https://github.com/SujalPatel1919", "icon": "GitHub" },
     { "label": "LinkedIn", "sub": "in/sujal-patel-aa4056377", "url": "https://www.linkedin.com/in/sujal-patel-aa4056377", "icon": "LinkedIn" },
