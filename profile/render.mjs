@@ -87,7 +87,7 @@ const ICON_KEYS = {
   'PostgreSQL': 'siPostgresql', 'Git': 'siGit', 'Docker': 'siDocker',
   'SQL': 'siMysql', 'Jupyter Notebook': 'siJupyter', 'Matplotlib': 'custom-matplotlib',
   'AWS': 'custom-aws', 'Java': 'siOpenjdk', 'C++': 'siCplusplus',
-  'GitHub': 'siGithub', 'LinkedIn': 'siLinkedin', 'Instagram': 'siInstagram',
+  'GitHub': 'siGithub', 'LinkedIn': 'siLinkedin', 'Instagram': 'siInstagram', 'Email': 'siGmail',
 };
 
 // ---- avatar pixel grid (56x56 luminance -> shade index 0 bright .. 6 dark) ----

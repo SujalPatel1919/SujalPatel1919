@@ -18,6 +18,7 @@
   "links": [
     { "label": "GitHub", "sub": "@SujalPatel1919", "url": "https://github.com/SujalPatel1919", "icon": "GitHub" },
     { "label": "LinkedIn", "sub": "in/sujal-patel-aa4056377", "url": "https://www.linkedin.com/in/sujal-patel-aa4056377", "icon": "LinkedIn" },
+    { "label": "Email", "sub": "sujalpatel1498@gmail.com", "url": "mailto:sujalpatel1498@gmail.com", "icon": "Email" },
     { "label": "Instagram", "sub": "@sujalpatel_1919", "url": "https://www.instagram.com/sujalpatel_1919", "icon": "Instagram" }
   ],
   "colors": {
