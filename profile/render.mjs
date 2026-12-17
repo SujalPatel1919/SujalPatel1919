@@ -70,8 +70,20 @@ function iconPath(key, x, y, size, fill) {
   if (key === 'custom-aws') {
     return `<svg x="${x}" y="${y}" width="${size}" height="${size}" viewBox="0 0 24 24"><text x="12" y="16" text-anchor="middle" font-size="9" font-weight="700" fill="${fill}">aws</text></svg>`;
   }
-  if (key === 'custom-matplotlib') {
+  if (key === 'custom-matplotlib' || key === 'custom-dataviz') {
     return `<svg x="${x}" y="${y}" width="${size}" height="${size}" viewBox="0 0 24 24"><rect x="4" y="13" width="4" height="7" fill="${fill}"/><rect x="10" y="9" width="4" height="11" fill="${fill}"/><rect x="16" y="5" width="4" height="15" fill="${fill}"/></svg>`;
+  }
+  if (key === 'custom-oop') {
+    return `<svg x="${x}" y="${y}" width="${size}" height="${size}" viewBox="0 0 24 24"><text x="12" y="16" text-anchor="middle" font-size="8.5" font-weight="700" fill="${fill}">OOP</text></svg>`;
+  }
+  if (key === 'custom-ml') {
+    return `<svg x="${x}" y="${y}" width="${size}" height="${size}" viewBox="0 0 24 24"><path d="M6 6 L12 12 L18 6 M6 6 L6 18 M18 6 L18 18 M6 18 L12 12 L18 18" stroke="${fill}" stroke-width="1.6" fill="none"/><circle cx="6" cy="6" r="2.6" fill="${fill}"/><circle cx="18" cy="6" r="2.6" fill="${fill}"/><circle cx="12" cy="12" r="3" fill="${fill}"/><circle cx="6" cy="18" r="2.6" fill="${fill}"/><circle cx="18" cy="18" r="2.6" fill="${fill}"/></svg>`;
+  }
+  if (key === 'custom-data-analysis') {
+    return `<svg x="${x}" y="${y}" width="${size}" height="${size}" viewBox="0 0 24 24"><rect x="3" y="13" width="3.4" height="7" fill="${fill}"/><rect x="8.4" y="10" width="3.4" height="10" fill="${fill}"/><rect x="13.8" y="7" width="3.4" height="13" fill="${fill}"/><circle cx="17.5" cy="16.5" r="4" fill="none" stroke="${fill}" stroke-width="2"/><line x1="20.3" y1="19.3" x2="22.5" y2="21.5" stroke="${fill}" stroke-width="2.2"/></svg>`;
+  }
+  if (key === 'custom-problem-solving') {
+    return `<svg x="${x}" y="${y}" width="${size}" height="${size}" viewBox="0 0 24 24"><circle cx="12" cy="10" r="5.2" fill="${fill}"/><rect x="9.6" y="16" width="4.8" height="2" rx="0.8" fill="${fill}"/><rect x="10.6" y="19" width="2.8" height="2" rx="0.8" fill="${fill}"/><path d="M12 1.8 V4 M4.5 4.5 L6.2 6.2 M19.5 4.5 L17.8 6.2" stroke="${fill}" stroke-width="1.8" stroke-linecap="round"/></svg>`;
   }
   const ic = simpleIcons[key];
   if (!ic) {
@@ -87,6 +99,9 @@ const ICON_KEYS = {
   'PostgreSQL': 'siPostgresql', 'Git': 'siGit', 'Docker': 'siDocker',
   'SQL': 'siMysql', 'Jupyter Notebook': 'siJupyter', 'Matplotlib': 'custom-matplotlib',
   'AWS': 'custom-aws', 'Java': 'siOpenjdk', 'C++': 'siCplusplus',
+  'Object-Oriented Programming (OOP)': 'custom-oop', 'Data Analysis': 'custom-data-analysis',
+  'Machine Learning': 'custom-ml', 'Data Visualization': 'custom-dataviz',
+  'Amazon Web Services (AWS)': 'custom-aws', 'Problem Solving': 'custom-problem-solving',
   'GitHub': 'siGithub', 'LinkedIn': 'siLinkedin', 'Instagram': 'siInstagram', 'Email': 'siGmail',
 };
 
@@ -210,17 +225,29 @@ function aboutCard(theme) {
 // ---- Card 3: stack tiles ----
 function stackCard(theme) {
   const p = config.colors[theme];
-  const items = config.stack.slice(0, 16);
-  const cols = items.length <= 8 ? Math.max(1, items.length) : items.length <= 12 ? 6 : 8;
+  const items = config.stack.slice(0, 24);
+  const cols = items.length <= 8 ? Math.max(1, items.length) : items.length <= 18 ? 6 : 8;
   const gapX = 12, gapY = 14, x0 = 38, y0 = 86;
-  const tileW = Math.floor((1280 - x0 * 2 - (cols - 1) * gapX) / cols), tileH = 108;
+  const tileW = Math.floor((1280 - x0 * 2 - (cols - 1) * gapX) / cols), tileH = 112;
+  const tileLabel = (name, cx, cy) => {
+    const TX = cx + tileW / 2;
+    if (name.length <= 16) return `<text x="${TX}" y="${cy + 90}" text-anchor="middle" font-size="16" fill="${p.text}">${esc(name)}</text>`;
+    if (name.length <= 21) return `<text x="${TX}" y="${cy + 90}" text-anchor="middle" font-size="13" fill="${p.text}">${esc(name)}</text>`;
+    const lines = [];
+    let cur = '';
+    for (const w of name.split(' ')) {
+      if ((cur + ' ' + w).trim().length > 19 && cur) { lines.push(cur); cur = w; } else cur = (cur + ' ' + w).trim();
+    }
+    if (cur) lines.push(cur);
+    return lines.slice(0, 2).map((l, li) => `<text x="${TX}" y="${cy + 76 + li * 20}" text-anchor="middle" font-size="15" fill="${p.text}">${esc(l)}</text>`).join('');
+  };
   let body = cardTitle(48, 52, p, 'STACK', 1280);
   items.forEach((name, i) => {
     const cx = x0 + (i % cols) * (tileW + gapX), cy = y0 + Math.floor(i / cols) * (tileH + gapY);
     body += `<g class="sq" style="animation-delay:${(i * 0.09).toFixed(2)}s">
 <rect x="${cx}" y="${cy}" width="${tileW}" height="${tileH}" rx="14" fill="${theme === 'dark' ? '#211809' : '#FFF6E0'}" stroke="${p.border}" stroke-width="2"/>
-${iconPath(ICON_KEYS[name], cx + tileW / 2 - 19, cy + 16, 38, theme === 'dark' ? p.accent : p.accentDeep)}
-<text x="${cx + tileW / 2}" y="${cy + 86}" text-anchor="middle" font-size="16" fill="${p.text}">${esc(name)}</text></g>`;
+${iconPath(ICON_KEYS[name], cx + tileW / 2 - 19, cy + 13, 38, theme === 'dark' ? p.accent : p.accentDeep)}
+${tileLabel(name, cx, cy)}</g>`;
   });
   const rows = Math.ceil(items.length / cols) || 1;
   return svg(1280, y0 + rows * tileH + (rows - 1) * gapY + 30, p, body, 'Stack');

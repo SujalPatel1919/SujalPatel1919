@@ -11,8 +11,10 @@
     { "when": "2025", "date": "2025", "message": "Started on GitHub — first steps in code" }
   ],
   "stack": [
-    "Python", "Pandas", "NumPy", "scikit-learn", "TensorFlow", "SQL",
-    "Jupyter Notebook", "Matplotlib", "AWS", "Git", "Java", "C++"
+    "Python", "Java", "C++", "Object-Oriented Programming (OOP)", "Data Analysis",
+    "Machine Learning", "Pandas", "NumPy", "SQL", "Data Visualization",
+    "Jupyter Notebook", "TensorFlow", "scikit-learn", "Amazon Web Services (AWS)",
+    "Git", "GitHub", "Problem Solving"
   ],
   "projects": [],
   "links": [
