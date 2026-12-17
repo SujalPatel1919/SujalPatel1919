@@ -19,7 +19,7 @@
   "projects": [
     {
       "name": "Portfolio Website",
-      "description": "3D animated portfolio — Next.js, real-time WebGL hero, printable resume, live site on Vercel",
+      "description": "3D animated portfolio ",
       "language": "TypeScript",
       "tags": ["Next.js", "Three.js", "Tailwind CSS"],
       "url": "https://portfolio-gamma-rosy-67.vercel.app"
