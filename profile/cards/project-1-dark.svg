@@ -7,7 +7,7 @@ text{font-family:'JetBrains Mono',ui-monospace,monospace}
 .sweep{display:none}
 </style>
 <text x="40" y="66" font-size="26" font-weight="700" fill="#FBF3DC">Portfolio Website</text>
-<text x="40" y="108" font-size="19" fill="#B3A27E">3D animated portfolio — Next.js, real-time WebGL hero, printable resume, live site on Vercel</text>
+<text x="40" y="108" font-size="19" fill="#B3A27E">3D animated portfolio </text>
 <circle cx="52" cy="158" r="9" fill="#E3C26A"/><text x="72" y="166" font-size="18" fill="#FBF3DC">TypeScript</text>
 <rect x="40" y="186" width="118" height="30" rx="15" fill="#5C4718"/><text x="99" y="207" text-anchor="middle" font-size="15" fill="#FBF3DC">Next.js</text><rect x="172" y="186" width="118" height="30" rx="15" fill="#5C4718"/><text x="231" y="207" text-anchor="middle" font-size="15" fill="#FBF3DC">Three.js</text><rect x="304" y="186" width="118" height="30" rx="15" fill="#5C4718"/><text x="363" y="207" text-anchor="middle" font-size="15" fill="#FBF3DC">Tailwind CSS</text>
 </svg>
