@@ -1,0 +1,41 @@
+name: Profile cards
+
+on:
+  schedule:
+    - cron: "0 2 * * *" # daily, 02:00 UTC
+  workflow_dispatch:
+  # No paths filter: the workflow's own commits use GITHUB_TOKEN, which never
+  # triggers new runs, so this cannot loop. A paths filter broke the first run.
+  push:
+    branches: [main]
+
+permissions:
+  contents: write
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+      - run: npm ci
+      - name: Fetch GitHub data
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: npm run fetch
+      - name: Render cards + README
+        run: npm run render
+      - name: Commit if changed
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add README.md profile/cards
+          if git diff --cached --quiet; then
+            echo "No changes."
+          else
+            git commit -m "Update profile cards"
+            git push
+          fi

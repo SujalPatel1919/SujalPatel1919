@@ -1,0 +1,36 @@
+{
+  "username": "SujalPatel1919",
+  "name": "Sujal Patel",
+  "shortName": "SUJAL",
+  "role": "AI/ML · DATA ANALYTICS · FULL-STACK · MOBILE",
+  "location": "INDIA — OPEN TO REMOTE / HYBRID",
+  "about": [
+    { "when": "today", "date": "now", "message": "Building intelligent, data-driven products end to end" },
+    { "when": "this week", "date": "this week", "message": "Sharpening AI/ML and data analytics skills" },
+    { "when": "last month", "date": "last month", "message": "Building responsive web apps with React and Next.js" },
+    { "when": "2025", "date": "2025", "message": "Started on GitHub — first steps in code" }
+  ],
+  "stack": [
+    "Python", "Pandas", "NumPy", "scikit-learn", "TensorFlow", "SQL",
+    "Jupyter Notebook", "Matplotlib", "AWS", "Git", "Java", "C++"
+  ],
+  "projects": [],
+  "links": [
+    { "label": "GitHub", "sub": "@SujalPatel1919", "url": "https://github.com/SujalPatel1919", "icon": "GitHub" },
+    { "label": "LinkedIn", "sub": "in/sujal-patel-aa4056377", "url": "https://www.linkedin.com/in/sujal-patel-aa4056377", "icon": "LinkedIn" },
+    { "label": "Instagram", "sub": "@sujalpatel_1919", "url": "https://www.instagram.com/sujalpatel_1919", "icon": "Instagram" }
+  ],
+  "colors": {
+    "light": {
+      "card": "#FFFBF2", "border": "#E8D9B0", "text": "#2E2410", "secondary": "#8A7A52",
+      "accent": "#C9A227", "accentDeep": "#8C6A1F",
+      "squares": ["#F1E7CE", "#EAD9A4", "#DFC26E", "#C9A227", "#8C6A1F"]
+    },
+    "dark": {
+      "card": "#171208", "border": "#4A3A16", "text": "#FBF3DC", "secondary": "#B3A27E",
+      "accent": "#E3C26A", "accentDeep": "#C9A227",
+      "squares": ["#2B2110", "#5C4718", "#8C6A1F", "#C9A227", "#F2D57E"]
+    }
+  },
+  "animationSeconds": 12
+}
