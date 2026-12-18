@@ -19,14 +19,14 @@
   "projects": [
     {
       "name": "Portfolio Website",
-      "description": "My 3-D animated portfolio ",
+      "description": "My 3-D animated portfolio.",
       "language": "TypeScript",
       "tags": ["Next.js", "Three.js", "Tailwind CSS"],
       "url": "https://portfolio-gamma-rosy-67.vercel.app"
     },
     {
       "name": "Grimoire — Cozy PDF Reader",
-      "description": "Fantasy PDF reader - Everything stays on your computer",
+      "description": "Fantasy PDF reader - Everything stays on your computer.",
       "language": "JavaScript",
       "tags": ["Vite", "PDF.js", "IndexedDB"],
       "url": "https://github.com/SujalPatel1919/Grimoire"
