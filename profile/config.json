@@ -23,6 +23,13 @@
       "language": "TypeScript",
       "tags": ["Next.js", "Three.js", "Tailwind CSS"],
       "url": "https://portfolio-gamma-rosy-67.vercel.app"
+    },
+    {
+      "name": "Grimoire — Cozy PDF Reader",
+      "description": "Frontend-only fantasy PDF reader — 3D page flip + Slide/Scroll modes, reading-light presets, generative rain & piano, IndexedDB library (no uploads)",
+      "language": "JavaScript",
+      "tags": ["Vite", "PDF.js", "IndexedDB"],
+      "url": "https://github.com/SujalPatel1919/Grimoire"
     }
   ],
   "links": [
