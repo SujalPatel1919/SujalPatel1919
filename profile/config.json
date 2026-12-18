@@ -26,7 +26,7 @@
     },
     {
       "name": "Grimoire — Cozy PDF Reader",
-      "description": "Fantasy PDF reader - Everything stays on your computer.",
+      "description": "Read PDFs by lamplight — nothing leaves your computer.",
       "language": "JavaScript",
       "tags": ["Vite", "PDF.js", "IndexedDB"],
       "url": "https://github.com/SujalPatel1919/Grimoire"
